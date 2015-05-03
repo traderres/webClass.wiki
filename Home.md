@@ -1,16 +1,23 @@
 # Welcome to the Web Class Syllabus  
-  
-  
-## Module 1: How to setup a basic MVC Web App 
-1. Setup the Development Environment
-2. Setup Basic Spring MVC Web App
-3. Add logging to the Web App
-4. Add an Application Watcher to web app
-5. Setup Source Control
 <br/>
 <br/>
 
-## Module 2: Intro to HTML and CSS
+## Module 1: Setup your development environment
+<br/>
+<br/>
+  
+## Module 2: Create a basic Spring MVC web App 
+1. Use Eclipse to create a dynamic web project
+2. Add Maven Dependencies
+3. Add Spring-MVC config xml files
+3. Setup Logback 
+4. Create a WelcomeController class
+5. Create a simple JSP view
+6. Debug your web app
+<br/>
+<br/>
+
+## Module 3: Intro to HTML and CSS
 1. HTML Fundamentals -- Forms
 2. HTML Fundamentals -- Links
 3. HTML Fundamentals -- GETs and POSTs
@@ -19,13 +26,13 @@
 <br/>
 <br/>
 
-## Module 3: Intro to Bootstrap 
+## Module 4: Intro to Bootstrap 
 1. How to add Bootstrap
 2. How to add a menu-bar to your web-app
 <br/>
 <br/>
 
-## Module 4: Intro to Java
+## Module 5: Intro to Java
 1. Advantages/Disadvantages of Java
 2. Java objects
 3. Java classes
@@ -35,7 +42,7 @@
 <br/>
 <br/>
 
-## Module 5:  Intro to Maven
+## Module 6:  Intro to Maven
 1. What is Maven?
 2. Advantages of Maven
 3. Disadvantages of Maven
@@ -43,13 +50,13 @@
 <br/>
 <br/>
 
-## Module 6:  Intro to Tomcat
+## Module 7:  Intro to Tomcat
 1. What is Tomcat?
 2. What does it do for you?
 3. How to deploy/undeploy your web app to Tomcat
 <br/>
 
-## Module 7:  AJAX Calls
+## Module 8:  AJAX Calls
 1. What is an AJAX call?
 2. How to make an AJAX call using JQuery
 3. Using an AJAX call to get some data onto your page
@@ -57,7 +64,7 @@
 <br/>
 <br/>
 
-## Module 8: Setting-up a database (using MySql)
+## Module 9: Setting-up a database (using MySql)
 1. How to create database tables 
 2. Using SQL to add data to the database tables (using mysql workbench)
 3. Using SQL to read data from the database tables (using mysql workbench)
@@ -65,7 +72,7 @@
 <br/>
 <br/>
 
-## Module 9: Learning SQL
+## Module 10: Learning SQL
 1. SQL Selects
 2. SQL Joins
 3. SQL inserts
@@ -75,7 +82,7 @@
 <br/>
 <br/>
 
-## Module 10: Hooking-up your back-end to the database
+## Module 11: Hooking-up your back-end to the database
 1. How to setup connection pool
 2. How to verify connection pool on web app startup
 3. Running SQL calls from your back-end code
@@ -83,7 +90,7 @@
 <br/>
 <br/>
 
-## Module 11: Session Data
+## Module 12: Session Data
 <ol style="margin: 0; padding: 0">
 <li style="margin: 0; padding; 0">What is session data?</li>
 <li style="margin: 0; padding; 0">Where is session data stored?  In the browser or the app server?
@@ -96,7 +103,7 @@
 <br/>
 <br/>
 
-## Module 12: Adding SSL encryption to your web app
+## Module 13: Adding SSL encryption to your web app
 1. How to create your own server cert
 2. How to add your server cert to Tomcat
 3. How to add your public cert to the browser 
