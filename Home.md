@@ -1,7 +1,7 @@
 # Welcome to the Web Class Syllabus  
   
   
-## Module 1: How to setup a Web App 
+## Module 1: How to setup a basic MVC Web App 
 1. Setup the Development Environment
 2. Setup Basic Spring MVC Web App
 3. Add logging to the Web App
