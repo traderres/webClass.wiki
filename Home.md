@@ -2,7 +2,7 @@
 <br/>
 <br/>
 
-## Module 1: Setup your development environment
+## Module 1: Setup your development env
 <br/>
 <br/>
   
