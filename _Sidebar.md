@@ -1,7 +1,8 @@
 Web Class Menu
+
 * [Sylabus][SylabusUrl]
 * [M1: Setup Development Env][SetupDevelopmentEnvUrl]
-* [M2: Setup Basic Spring Web App][SetupSpringMvcAppUrl]
+* [M2: Basic Spring Web App][SetupSpringMvcAppUrl]
 
 
 [SylabusUrl]:                  https://github.com/traderres/webClass/wiki
