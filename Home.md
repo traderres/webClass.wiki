@@ -3,6 +3,9 @@
 <br/>
 
 ## Module 1: Setup your development env
+ <ul>
+   <a href="https://github.com/traderres/webClass/blob/master/mod1_setupDevelopmentEnv/howToSetupDevelopmentEnvironment.txt">How to setup Development Environment</a>
+ </ul>
 <br/>
 <br/>
   
