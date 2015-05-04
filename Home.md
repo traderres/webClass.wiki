@@ -115,7 +115,7 @@
 <br/>
 
 
-## Module 13: Adding SSL encryption to your web app
+## Module 13: Adding SSL encryption to Tomcat
 1. How to create your own server cert
 2. How to add your server cert to Tomcat
 3. How to add your public cert to the browser 
