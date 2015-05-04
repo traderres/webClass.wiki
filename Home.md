@@ -9,6 +9,7 @@
 <br/>
 <br/>
   
+
 ## Module 2: Create a basic Spring MVC web App 
 1. Use Eclipse to create a dynamic web project
 2. Add Maven Dependencies
@@ -20,6 +21,7 @@
 <br/>
 <br/>
 
+
 ## Module 3: Intro to HTML and CSS
 1. HTML Fundamentals -- Forms
 2. HTML Fundamentals -- Links
@@ -29,11 +31,13 @@
 <br/>
 <br/>
 
+
 ## Module 4: Intro to Bootstrap 
 1. How to add Bootstrap
 2. How to add a menu-bar to your web-app
 <br/>
 <br/>
+
 
 ## Module 5: Intro to Java
 1. Advantages/Disadvantages of Java
@@ -45,6 +49,7 @@
 <br/>
 <br/>
 
+
 ## Module 6:  Intro to Maven
 1. What is Maven?
 2. Advantages of Maven
@@ -53,11 +58,13 @@
 <br/>
 <br/>
 
+
 ## Module 7:  Intro to Tomcat
 1. What is Tomcat?
 2. What does it do for you?
 3. How to deploy/undeploy your web app to Tomcat
 <br/>
+
 
 ## Module 8:  AJAX Calls
 1. What is an AJAX call?
@@ -67,13 +74,15 @@
 <br/>
 <br/>
 
-## Module 9: Setting-up a database (using MySql)
+
+## Module 9: Setting-up a Mysql database
 1. How to create database tables 
 2. Using SQL to add data to the database tables (using mysql workbench)
 3. Using SQL to read data from the database tables (using mysql workbench)
 4. Using SQL to delete data from a database table
 <br/>
 <br/>
+
 
 ## Module 10: Learning SQL
 1. SQL Selects
@@ -85,7 +94,8 @@
 <br/>
 <br/>
 
-## Module 11: Hooking-up your back-end to the database
+
+## Module 11: Hooking-up your back-end to the DB
 1. How to setup connection pool
 2. How to verify connection pool on web app startup
 3. Running SQL calls from your back-end code
@@ -93,12 +103,10 @@
 <br/>
 <br/>
 
-## Module 12: Session Data
-<ol style="margin: 0; padding: 0">
-<li style="margin: 0; padding; 0">What is session data?</li>
-<li style="margin: 0; padding; 0">Where is session data stored?  In the browser or the app server?
-</ol>
 
+## Module 12: Session Data
+1. What is session data?
+2. Where is session data stored?  In the browser or the app server?
 3. Setting session when logging in
 4. Displaying session data on a web page
 5. Getting session data in the back-end
@@ -106,10 +114,18 @@
 <br/>
 <br/>
 
+
 ## Module 13: Adding SSL encryption to your web app
 1. How to create your own server cert
 2. How to add your server cert to Tomcat
 3. How to add your public cert to the browser 
 4. How it really works -- e.g., you are provided a server cert
+<br/>
+<br/>
 
 
+## Module 14: Cashing data in the back-end
+1. Create a CacheUtilities class
+2. How to cache certain lists in the back-end
+<br/>
+<br/>
