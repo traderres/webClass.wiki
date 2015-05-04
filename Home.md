@@ -95,7 +95,7 @@
 <br/>
 
 
-## Module 11: Making database calls from the back-end
+## Module 11: Making SQL calls from the back-end
 1. How to setup connection pool
 2. How to verify connection pool on web app startup
 3. Running SQL calls from your back-end code
