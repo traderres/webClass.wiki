@@ -129,3 +129,12 @@
 2. How to cache certain lists in the back-end
 <br/>
 <br/>
+
+
+## Module 15: Setting a Load Balancer 
+1. Advantages & Disadvantages
+2. How to setup a load balancer using apache mod_jk
+3. Deploying your webapp to multiple Tomcats
+3. Connect your Tomcats to the load balancer
+<br/>
+<br/>
