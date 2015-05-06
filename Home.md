@@ -36,8 +36,6 @@
 
 
 
-
-
 ## Module 5: Back-end:  Learning Java
 1. Advantages/Disadvantages of Java
 2. Java objects
@@ -52,10 +50,14 @@
 ## Module 6:  Setup an Exception Handler
 1. Advantages of a global exception handler
 2. What does it do for you?
+<br/>
+<br/>
 
 
 ## Module 7:  Intro to JavaScript
 1. Advantages/Disadvantages of JavaScript
+<br/>
+<br/>
 
 
 ## Module 8:  Making AJAX calls
@@ -80,6 +82,7 @@
 1. What is Tomcat?
 2. What does it do for you?
 3. How to deploy/undeploy your web app to Tomcat
+<br/>
 <br/>
 
 
