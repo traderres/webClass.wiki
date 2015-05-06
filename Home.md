@@ -12,7 +12,7 @@
 
 ## Module 2: Create a basic Spring MVC web App 
  <ul>
-   <a href="https://github.com/traderres/webClass/blob/master/mod2_setupSpringMvcWebApp/howToSetupSpringMvcWebApp.txt">How to create basic Spring MVC Web App</a>
+   <a href="https://github.com/traderres/webClass/blob/master/mod2_setupSpringMvcWebApp/howToSetupSpringMvcWebApp.txt">Create a basic Spring MVC Web App using Eclipse</a>
  </ul>
 <br/>
 <br/>
