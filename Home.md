@@ -18,6 +18,15 @@
 <br/>
 
 
+## Module 3: Setup Source Control using Git
+<ul>
+   <a href="https://github.com/traderres/webClass/blob/master/mod2_setupSpringMvcWebApp/howToSetupSpringMvcWebApp.txt">How to setup Git for Source Control</a>
+ </ul>
+<br/>
+<br/>
+
+
+
 ## Module 3: Intro to HTML and CSS
 1. HTML Fundamentals -- Forms
 2. HTML Fundamentals -- Links
