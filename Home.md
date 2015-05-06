@@ -20,14 +20,14 @@
 
 ## Module 3: Setup Source Control using Git
 <ul>
-   <a href="https://github.com/traderres/webClass/blob/master/mod2_setupSpringMvcWebApp/howToSetupSpringMvcWebApp.txt">How to setup Git for Source Control</a>
+   <a href="https://github.com/traderres/webClass/blob/master/mod3_useGitForSourceControl/howToSetupSourceControlWithGit.txt">How to setup Git for Source Control</a>
  </ul>
 <br/>
 <br/>
 
 
 
-## Module 3: Intro to HTML and CSS
+## Module 4: Intro to HTML and CSS
 1. HTML Fundamentals -- Forms
 2. HTML Fundamentals -- Links
 3. HTML Fundamentals -- GETs and POSTs
@@ -37,7 +37,7 @@
 <br/>
 
 
-## Module 4: Intro to Bootstrap 
+## Module 5: Intro to Bootstrap 
 1. How to add Bootstrap
 2. How to add a menu-bar to your web-app
 <br/>
@@ -45,7 +45,7 @@
 
 
 
-## Module 5: Using Java in the back-end
+## Module 6: Using Java in the back-end
 1. Advantages/Disadvantages of Java
 2. Java objects
 3. Java classes
@@ -56,20 +56,20 @@
 <br/>
 
 
-## Module 6:  Setup a Global Exception Handler
+## Module 7:  Setup a Global Exception Handler
 1. Advantages of a global exception handler
 2. What does it do for you?
 <br/>
 <br/>
 
 
-## Module 7:  Intro to JavaScript
+## Module 8:  Intro to JavaScript
 1. Advantages/Disadvantages of JavaScript
 <br/>
 <br/>
 
 
-## Module 8:  Making AJAX calls
+## Module 9:  Making AJAX calls
 1. What is an AJAX call?
 2. How to make an AJAX call using JQuery
 3. Using an AJAX call to get some data on your page
@@ -79,7 +79,7 @@
 <br/>
 
 
-## Module 9:  Intro to Maven
+## Module 10:  Intro to Maven
 1. What is Maven?
 2. Advantages of Maven
 3. Disadvantages of Maven
@@ -88,7 +88,7 @@
 <br/>
 
 
-## Module 10:  Intro to Tomcat
+## Module 11:  Intro to Tomcat
 1. What is Tomcat?
 2. What does it do for you?
 3. How to deploy/undeploy your web app to Tomcat
@@ -98,7 +98,7 @@
 
 
 
-## Module 11: Setting-up a Mysql database
+## Module 12: Setting-up a Mysql database
 1. How to create database tables 
 2. Using SQL to add data to the database tables (using mysql workbench)
 3. Using SQL to read data from the database tables (using mysql workbench)
@@ -107,7 +107,7 @@
 <br/>
 
 
-## Module 12: Learning SQL
+## Module 13: Learning SQL
 1. SQL Selects
 2. SQL Joins
 3. SQL inserts
@@ -118,7 +118,7 @@
 <br/>
 
               
-## Module 13: Using Java to run SQL Calls 
+## Module 14: Using Java to run SQL Calls 
 1. How to setup connection pool
 2. How to verify connection pool on web app startup
 3. Running SQL calls from your back-end code
@@ -127,7 +127,7 @@
 <br/>
 
 
-## Module 14: Working with Session Data
+## Module 15: Working with Session Data
 1. What is session data?
 2. Where is session data stored?  In the browser or the app server?
 3. Setting session when logging in
@@ -138,7 +138,7 @@
 <br/>
 
 
-## Module 15: Adding SSL encryption to Tomcat
+## Module 16: Adding SSL encryption to Tomcat
 1. How to create your own server cert
 2. How to add your server cert to Tomcat
 3. How to add your public cert to the browser 
@@ -147,14 +147,14 @@
 <br/>
 
 
-## Module 16: Caching data in the back-end
+## Module 17: Caching data in the back-end
 1. Create a CacheUtilities class
 2. How to cache certain lists in the back-end
 <br/>
 <br/>
 
 
-## Module 17: Setting a Load Balancer 
+## Module 18: Setting a Load Balancer 
 1. Advantages & Disadvantages
 2. How to setup a load balancer using apache mod_jk
 3. Deploying your webapp to multiple Tomcats
