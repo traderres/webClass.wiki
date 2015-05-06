@@ -36,7 +36,7 @@
 
 
 
-## Module 5: Back-end:  Learning Java
+## Module 5: Using Java in the back-end
 1. Advantages/Disadvantages of Java
 2. Java objects
 3. Java classes
@@ -47,7 +47,7 @@
 <br/>
 
 
-## Module 6:  Setup an Exception Handler
+## Module 6:  Setup a Global Exception Handler
 1. Advantages of a global exception handler
 2. What does it do for you?
 <br/>
@@ -63,8 +63,9 @@
 ## Module 8:  Making AJAX calls
 1. What is an AJAX call?
 2. How to make an AJAX call using JQuery
-3. Using an AJAX call to get some data onto your page
-4. Using an AJAX call to display a popup
+3. Using an AJAX call to get some data on your page
+4. Using an AJAX call to put some HTML on your page
+5. Using an AJAX call to display a popup
 <br/>
 <br/>
 
@@ -108,7 +109,7 @@
 <br/>
 
               
-## Module 13: Using java to run SQL calls 
+## Module 13: Using Java to run SQL Calls 
 1. How to setup connection pool
 2. How to verify connection pool on web app startup
 3. Running SQL calls from your back-end code
@@ -117,7 +118,7 @@
 <br/>
 
 
-## Module 14: Session Data
+## Module 14: Working with Session Data
 1. What is session data?
 2. Where is session data stored?  In the browser or the app server?
 3. Setting session when logging in
