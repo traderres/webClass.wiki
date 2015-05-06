@@ -35,7 +35,10 @@
 <br/>
 
 
-## Module 5: Intro to Java
+
+
+
+## Module 5: Back-end:  Learning Java
 1. Advantages/Disadvantages of Java
 2. Java objects
 3. Java classes
@@ -46,23 +49,16 @@
 <br/>
 
 
-## Module 6:  Intro to Maven
-1. What is Maven?
-2. Advantages of Maven
-3. Disadvantages of Maven
-4. Building your WAR file with Maven
-<br/>
-<br/>
-
-
-## Module 7:  Intro to Tomcat
-1. What is Tomcat?
+## Module 6:  Setup an Exception Handler
+1. Advantages of a global exception handler
 2. What does it do for you?
-3. How to deploy/undeploy your web app to Tomcat
-<br/>
 
 
-## Module 8:  AJAX Calls
+## Module 7:  Intro to JavaScript
+1. Advantages/Disadvantages of JavaScript
+
+
+## Module 8:  Making AJAX calls
 1. What is an AJAX call?
 2. How to make an AJAX call using JQuery
 3. Using an AJAX call to get some data onto your page
@@ -71,7 +67,25 @@
 <br/>
 
 
-## Module 9: Setting-up a Mysql database
+## Module 9:  Intro to Maven
+1. What is Maven?
+2. Advantages of Maven
+3. Disadvantages of Maven
+4. Building your WAR file with Maven
+<br/>
+<br/>
+
+
+## Module 10:  Intro to Tomcat
+1. What is Tomcat?
+2. What does it do for you?
+3. How to deploy/undeploy your web app to Tomcat
+<br/>
+
+
+
+
+## Module 11: Setting-up a Mysql database
 1. How to create database tables 
 2. Using SQL to add data to the database tables (using mysql workbench)
 3. Using SQL to read data from the database tables (using mysql workbench)
@@ -80,7 +94,7 @@
 <br/>
 
 
-## Module 10: Learning SQL
+## Module 12: Learning SQL
 1. SQL Selects
 2. SQL Joins
 3. SQL inserts
@@ -91,7 +105,7 @@
 <br/>
 
               
-## Module 11: Using java to run SQL calls 
+## Module 13: Using java to run SQL calls 
 1. How to setup connection pool
 2. How to verify connection pool on web app startup
 3. Running SQL calls from your back-end code
@@ -100,7 +114,7 @@
 <br/>
 
 
-## Module 12: Session Data
+## Module 14: Session Data
 1. What is session data?
 2. Where is session data stored?  In the browser or the app server?
 3. Setting session when logging in
@@ -111,7 +125,7 @@
 <br/>
 
 
-## Module 13: Adding SSL encryption to Tomcat
+## Module 15: Adding SSL encryption to Tomcat
 1. How to create your own server cert
 2. How to add your server cert to Tomcat
 3. How to add your public cert to the browser 
@@ -120,14 +134,14 @@
 <br/>
 
 
-## Module 14: Cashing data in the back-end
+## Module 16: Caching data in the back-end
 1. Create a CacheUtilities class
 2. How to cache certain lists in the back-end
 <br/>
 <br/>
 
 
-## Module 15: Setting a Load Balancer 
+## Module 17: Setting a Load Balancer 
 1. Advantages & Disadvantages
 2. How to setup a load balancer using apache mod_jk
 3. Deploying your webapp to multiple Tomcats
