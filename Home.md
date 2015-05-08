@@ -4,7 +4,7 @@
 
 ## Module 1: Setup your development env
  <ul>
-   <a href="https://github.com/traderres/webClass/blob/master/mod1_setupDevelopmentEnv/howToSetupDevelopmentEnvironment.txt">How to setup Development Environment</a>
+   <a href="https://github.com/traderres/webClass/blob/master/howToSetupDevelopmentEnv/howToSetupDevelopmentEnvironment.txt">How to setup Development Environment</a>
  </ul>
 <br/>
 <br/>
@@ -12,7 +12,7 @@
 
 ## Module 2: Create a basic Spring MVC web App 
  <ul>
-   <a href="https://github.com/traderres/webClass/blob/master/mod2_setupSpringMvcWebApp/howToSetupSpringMvcWebApp.txt">Create a basic Spring MVC Web App using Eclipse</a>
+   <a href="https://github.com/traderres/webClass/blob/master/howToCreateBasicSpringMvcWebApp/howToCreateBasicSpringMvcWebApp.txt">Create a basic Spring MVC Web App using Eclipse</a>
  </ul>
 <br/>
 <br/>
@@ -21,7 +21,7 @@
 
 ## Module 3: Setup Source Control using Git
 <ul>
-   <a href="https://github.com/traderres/webClass/blob/master/mod3_useGitForSourceControl/howToSetupSourceControlWithGit.txt">How to setup Git for Source Control</a>
+   <a href="https://github.com/traderres/webClass/blob/master/howToSetupGitForSourceControl/howToSetupGitForSourceControl.txt">How to setup Git for Source Control</a>
  </ul>
 <br/>
 <br/>
