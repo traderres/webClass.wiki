@@ -57,20 +57,34 @@
 <br/>
 
 
-## Module 7:  Setup a Global Exception Handler
-1. Advantages of a global exception handler
-2. What does it do for you?
+## Module 7:  Logging in Java w/Logback
+1. Logging explained
+2. How to add Logback to a java command-line program
+2. How to add Logback to a java web app
+3. Simple logback.xml
 <br/>
 <br/>
 
 
-## Module 8:  Intro to JavaScript
+## Module 8:  Handling Exceptions in Java
+1. Exceptions Explained
+2. Throwing a Runtime Exception
+3. Try/Catch/Finally blocks
+4. Checked vs Unchecked Exceptions 
+5. Setting-up a Global Exception Handler
+<br/>
+<br/>
+
+
+
+## Module 9:  Intro to JavaScript
 1. Advantages/Disadvantages of JavaScript
+2. Great online book:  <a href="http://eloquentjavascript.net/">Eloquent JavaScript</a>
 <br/>
 <br/>
 
 
-## Module 9:  Making AJAX calls
+## Module 10:  Making AJAX calls
 1. What is an AJAX call?
 2. How to make an AJAX call using JQuery
 3. Using an AJAX call to get some data on your page
@@ -80,7 +94,7 @@
 <br/>
 
 
-## Module 10:  Intro to Maven
+## Module 11:  Intro to Maven
 1. What is Maven?
 2. Advantages of Maven
 3. Disadvantages of Maven
@@ -89,7 +103,7 @@
 <br/>
 
 
-## Module 11:  Intro to Tomcat
+## Module 12:  Intro to Tomcat
 1. What is Tomcat?
 2. What does it do for you?
 3. How to deploy/undeploy your web app to Tomcat
@@ -99,7 +113,7 @@
 
 
 
-## Module 12: Setting-up a Mysql database
+## Module 13: Setting-up a Mysql database
 1. How to create database tables 
 2. Using SQL to add data to the database tables (using mysql workbench)
 3. Using SQL to read data from the database tables (using mysql workbench)
@@ -108,7 +122,7 @@
 <br/>
 
 
-## Module 13: Learning SQL
+## Module 14: Learning SQL
 1. SQL Selects
 2. SQL Joins
 3. SQL inserts
@@ -119,7 +133,7 @@
 <br/>
 
               
-## Module 14: Using Java to run SQL Calls 
+## Module 15: Using Java to run SQL Calls 
 1. How to setup connection pool
 2. How to verify connection pool on web app startup
 3. Running SQL calls from your back-end code
@@ -128,7 +142,7 @@
 <br/>
 
 
-## Module 15: Working with Session Data
+## Module 16: Working with Session Data
 1. What is session data?
 2. Where is session data stored?  In the browser or the app server?
 3. Setting session when logging in
@@ -139,7 +153,7 @@
 <br/>
 
 
-## Module 16: Adding SSL encryption to Tomcat
+## Module 17: Adding SSL encryption to Tomcat
 1. How to create your own server cert
 2. How to add your server cert to Tomcat
 3. How to add your public cert to the browser 
@@ -148,14 +162,14 @@
 <br/>
 
 
-## Module 17: Caching data in the back-end
+## Module 18: Caching data in the back-end
 1. Create a CacheUtilities class
 2. How to cache certain lists in the back-end
 <br/>
 <br/>
 
 
-## Module 18: Setting a Load Balancer 
+## Module 19: Setting a Load Balancer 
 1. Advantages & Disadvantages
 2. How to setup a load balancer using apache mod_jk
 3. Deploying your webapp to multiple Tomcats
