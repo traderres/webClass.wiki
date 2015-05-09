@@ -46,7 +46,7 @@
 
 
 
-## Module 6: Using Java in the back-end
+## Module 6: Intro to Java 
 1. Advantages/Disadvantages of Java
 2. Java objects
 3. Java classes
