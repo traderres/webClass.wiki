@@ -113,10 +113,10 @@
 
 
 
-## Module 13: Setting-up a Mysql database
+## Module 13: Setting-up a MySql database
 1. How to create database tables 
-2. Using SQL to add data to the database tables (using mysql workbench)
-3. Using SQL to read data from the database tables (using mysql workbench)
+2. Using SQL to add data to the database tables (using MySql workbench)
+3. Using SQL to read data from the database tables (using MySql workbench)
 4. Using SQL to delete data from a database table
 <br/>
 <br/>
