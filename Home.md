@@ -31,7 +31,7 @@
 ## Module 4: Intro to HTML
 1. <a href="https://github.com/traderres/webClass/blob/master/learnHtml/part1_structure.txt">HTML web page structure</a>
 2. <a href="https://github.com/traderres/webClass/blob/master/learnHtml/part2_nonFormElements.txt">HTML non-form elements</a> 
-3. <a href="https://github.com/traderres/webClass/blob/master/learnHtml/part3_formElements.txt</a>HTML form elements</a>
+3. <a href="https://github.com/traderres/webClass/blob/master/learnHtml/part3_formElements.txt">HTML form elements</a>
 4. Tables
 5. Links
 6. Images
