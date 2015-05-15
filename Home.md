@@ -28,6 +28,14 @@
 <br/>
 
 
+## Module 4: How to build and deploy your web application
+<ul>
+   <li><a href="https://github.com/traderres/webClass/blob/master/howToCreateBasicSpringMvcWebApp/howToBuildWarFile_usingANT.txt">How to build your WAR file using ANT</a></li>
+   <li><a href="https://github.com/traderres/webClass/blob/master/howToCreateBasicSpringMvcWebApp/howToBuildWarFile_usingMaven.txt">How to build your WAR file using Maven</a></li>
+ </ul>
+<br/>
+<br/>
+
 
 ## Module 4: Intro to HTML
 1. <a href="https://github.com/traderres/webClass/blob/master/learnHtml/part1_structure.txt">HTML web page structure</a>
