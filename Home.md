@@ -80,7 +80,6 @@
 <br/>
 <br/>
 
-
 ## Module 10:  Logging in Java w/Logback
 1. Logging explained
 2. How to add Logback to a java command-line program
@@ -90,7 +89,18 @@
 <br/>
 
 
-## Module 11:  Handling Exceptions in Java
+## Module 11: Web App Startup & Shutdown
+1. Listener Class explained
+2. Running Java code on web app startup
+3. Running Javfa code on web app shutdown
+<br/>
+<br/>
+
+
+
+
+
+## Module 12:  Handling Exceptions in Java
 1. Exceptions Explained
 2. Throwing a Runtime Exception
 3. Try/Catch/Finally blocks
@@ -104,7 +114,7 @@
 
 
 
-## Module 12:  Making AJAX calls
+## Module 13:  Making AJAX calls
 1. What is an AJAX call?
 2. How to make an AJAX call using JQuery
 3. Using an AJAX call to get some data on your page
@@ -114,7 +124,7 @@
 <br/>
 
 
-## Module 13:  Intro to Maven
+## Module 14:  Intro to Maven
 1. What is Maven?
 2. Advantages of Maven
 3. Disadvantages of Maven
@@ -123,7 +133,7 @@
 <br/>
 
 
-## Module 14:  Intro to Tomcat
+## Module 15:  Intro to Tomcat
 1. What is Tomcat?
 2. What does it do for you?
 3. How to deploy/undeploy your web app to Tomcat
@@ -133,7 +143,7 @@
 
 
 
-## Module 15: Setting-up a MySql database
+## Module 16: Setting-up a MySql database
 1. How to create database tables 
 2. Using SQL to add data to the database tables (using MySql workbench)
 3. Using SQL to read data from the database tables (using MySql workbench)
@@ -142,7 +152,7 @@
 <br/>
 
 
-## Module 16: Learning SQL
+## Module 17: Learning SQL
 1. SQL Selects
 2. SQL Joins
 3. SQL inserts
@@ -153,7 +163,7 @@
 <br/>
 
               
-## Module 17: Using Java to run SQL Calls 
+## Module 18: Using Java to run SQL Calls 
 1. How to setup connection pool
 2. How to verify connection pool on web app startup
 3. Running SQL calls from your back-end code
@@ -162,7 +172,7 @@
 <br/>
 
 
-## Module 18: Working with Session Data
+## Module 19: Working with Session Data
 1. What is session data?
 2. Where is session data stored?  In the browser or the app server?
 3. Setting session when logging in
@@ -173,7 +183,7 @@
 <br/>
 
 
-## Module 19: Adding SSL encryption to Tomcat
+## Module 20: Adding SSL encryption to Tomcat
 1. How to create your own server cert
 2. How to add your server cert to Tomcat
 3. How to add your public cert to the browser 
@@ -182,7 +192,7 @@
 <br/>
 
 
-## Module 20: Caching data in the back-end
+## Module 21: Caching data in the back-end
 1. Create a CacheUtilities class
 2. How to cache certain lists in the back-end
 <br/>
