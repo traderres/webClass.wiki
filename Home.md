@@ -197,7 +197,7 @@
 <br/>
 
 
-## Module 23: Setting-up a Load Balancer w/mod_jk 
+## Module 23: Setting-up a Load Balancer
 1. Advantages & Disadvantages
 2. How to setup a load balancer using apache mod_jk
 3. Deploying your webapp to multiple Tomcats
