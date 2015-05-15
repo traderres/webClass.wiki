@@ -10,7 +10,7 @@
 <br/>
   
 
-## Module 2: Create a basic Spring MVC web App 
+## Module 2: Create a basic Spring MVC Web App 
  <ul>
    <li><a href="https://github.com/traderres/webClass/blob/master/howToCreateBasicSpringMvcWebApp/howToCreateBasicSpringMvcWebApp_usingANT.txt">Create a basic Spring MVC Web App using Eclipse and ANT</a></li>
    <li><a href="https://github.com/traderres/webClass/blob/master/howToCreateBasicSpringMvcWebApp/howToCreateBasicSpringMvcWebApp_usingMaven.txt">Create a basic Spring MVC Web App using Eclipse and Maven</a></li>
@@ -28,7 +28,7 @@
 <br/>
 
 
-## Module 4: How to build and deploy your web application
+## Module 4: Build and Deploy your Web App
 <ul>
    <li><a href="https://github.com/traderres/webClass/blob/master/howToCreateBasicSpringMvcWebApp/howToBuildWarFile_usingANT.txt">How to build your WAR file using ANT</a></li>
    <li><a href="https://github.com/traderres/webClass/blob/master/howToCreateBasicSpringMvcWebApp/howToBuildWarFile_usingMaven.txt">How to build your WAR file using Maven</a></li>
