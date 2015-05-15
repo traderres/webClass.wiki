@@ -37,7 +37,7 @@
 <br/>
 
 
-## Module 4: Intro to HTML
+## Module 5: Intro to HTML
 1. <a href="https://github.com/traderres/webClass/blob/master/learnHtml/part1_structure.txt">HTML web page structure</a>
 2. <a href="https://github.com/traderres/webClass/blob/master/learnHtml/part2_nonFormElements.txt">HTML non-form elements</a> 
 3. <a href="https://github.com/traderres/webClass/blob/master/learnHtml/part3_formElements.txt">HTML form elements</a>
@@ -49,20 +49,20 @@
 <br/>
 
 
-## Module 5:  Intro to JavaScript
+## Module 6:  Intro to JavaScript
 1. Advantages/Disadvantages of JavaScript
 2. Great online book:  <a href="http://eloquentjavascript.net/">Eloquent JavaScript</a>
 <br/>
 <br/>
 
 
-## Module 6:  Intro to CSS
+## Module 7:  Intro to CSS
 4. CSS Fundamentals -- intro to divs
 5. Make the web app look better<br/>
 <br/>
 
 
-## Module 7: Intro to Bootstrap 
+## Module 8: Intro to Bootstrap 
 1. How to add Bootstrap
 2. How to add a menu-bar to your web-app
 <br/>
@@ -70,7 +70,7 @@
 
 
 
-## Module 8: Intro to Java 
+## Module 9: Intro to Java 
 1. Advantages/Disadvantages of Java
 2. Java objects
 3. Java classes
@@ -81,7 +81,7 @@
 <br/>
 
 
-## Module 9:  Logging in Java w/Logback
+## Module 10:  Logging in Java w/Logback
 1. Logging explained
 2. How to add Logback to a java command-line program
 2. How to add Logback to a java web app
@@ -90,7 +90,7 @@
 <br/>
 
 
-## Module 10:  Handling Exceptions in Java
+## Module 11:  Handling Exceptions in Java
 1. Exceptions Explained
 2. Throwing a Runtime Exception
 3. Try/Catch/Finally blocks
@@ -104,7 +104,7 @@
 
 
 
-## Module 11:  Making AJAX calls
+## Module 12:  Making AJAX calls
 1. What is an AJAX call?
 2. How to make an AJAX call using JQuery
 3. Using an AJAX call to get some data on your page
@@ -114,7 +114,7 @@
 <br/>
 
 
-## Module 12:  Intro to Maven
+## Module 13:  Intro to Maven
 1. What is Maven?
 2. Advantages of Maven
 3. Disadvantages of Maven
@@ -123,7 +123,7 @@
 <br/>
 
 
-## Module 13:  Intro to Tomcat
+## Module 14:  Intro to Tomcat
 1. What is Tomcat?
 2. What does it do for you?
 3. How to deploy/undeploy your web app to Tomcat
@@ -133,7 +133,7 @@
 
 
 
-## Module 14: Setting-up a MySql database
+## Module 15: Setting-up a MySql database
 1. How to create database tables 
 2. Using SQL to add data to the database tables (using MySql workbench)
 3. Using SQL to read data from the database tables (using MySql workbench)
@@ -142,7 +142,7 @@
 <br/>
 
 
-## Module 15: Learning SQL
+## Module 16: Learning SQL
 1. SQL Selects
 2. SQL Joins
 3. SQL inserts
@@ -153,7 +153,7 @@
 <br/>
 
               
-## Module 16: Using Java to run SQL Calls 
+## Module 17: Using Java to run SQL Calls 
 1. How to setup connection pool
 2. How to verify connection pool on web app startup
 3. Running SQL calls from your back-end code
@@ -162,7 +162,7 @@
 <br/>
 
 
-## Module 17: Working with Session Data
+## Module 18: Working with Session Data
 1. What is session data?
 2. Where is session data stored?  In the browser or the app server?
 3. Setting session when logging in
@@ -173,7 +173,7 @@
 <br/>
 
 
-## Module 18: Adding SSL encryption to Tomcat
+## Module 19: Adding SSL encryption to Tomcat
 1. How to create your own server cert
 2. How to add your server cert to Tomcat
 3. How to add your public cert to the browser 
@@ -182,14 +182,14 @@
 <br/>
 
 
-## Module 19: Caching data in the back-end
+## Module 20: Caching data in the back-end
 1. Create a CacheUtilities class
 2. How to cache certain lists in the back-end
 <br/>
 <br/>
 
 
-## Module 20: Setting a Load Balancer 
+## Module 21: Setting a Load Balancer 
 1. Advantages & Disadvantages
 2. How to setup a load balancer using apache mod_jk
 3. Deploying your webapp to multiple Tomcats
