@@ -190,14 +190,14 @@
 
 
 
-## Module 22: How to create a redirector web app
+## Module 22: Creating a "Redirector" Web App
 1. When to use the redirector
 2. How to create a redirect webapp using urlRewrite
 <br/>
 <br/>
 
 
-## Module 22: Setting a Load Balancer 
+## Module 23: Setting a Load Balancer 
 1. Advantages & Disadvantages
 2. How to setup a load balancer using apache mod_jk
 3. Deploying your webapp to multiple Tomcats
