@@ -30,8 +30,8 @@
 
 ## Module 4: Build and Deploy your Web App
 <ul>
-   <li><a href="https://github.com/traderres/webClass/blob/master/howToCreateBasicSpringMvcWebApp/howToBuildWarFile_usingANT.txt">How to build your WAR file using ANT</a></li>
-   <li><a href="https://github.com/traderres/webClass/blob/master/howToCreateBasicSpringMvcWebApp/howToBuildWarFile_usingMaven.txt">How to build your WAR file using Maven</a></li>
+   <li><a href="https://github.com/traderres/webClass/blob/master/learnSpringMvcWeb/howToBuildWarFile_usingANT.txt">How to build your WAR file using ANT</a></li>
+   <li><a href="https://github.com/traderres/webClass/blob/master/learnSpringMvcWeb/howToBuildWarFile_usingMaven.txt">How to build your WAR file using Maven</a></li>
  </ul>
 <br/>
 <br/>
@@ -93,7 +93,7 @@
 1. Listener Class explained
 2. Running Java code on web app startup
 3. Running Javfa code on web app shutdown
-4. <a href="https://github.com/traderres/webClass/blob/master/howToCreateBasicSpringMvcWebApp/howToCreateApplicationWatcher.txt">How to create Application Watcher Class</a>
+4. <a href="https://github.com/traderres/webClass/blob/master/learnSpringMvcWeb/howToCreateApplicationWatcher.txt">How to create Application Watcher Class</a>
 <br/>
 <br/>
 
