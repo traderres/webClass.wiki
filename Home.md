@@ -117,7 +117,7 @@
 
 ## Module 13:  Making AJAX calls
 1. What is an AJAX call?
-2. How to make an AJAX call using JQuery
+2. <a href="https://github.com/traderres/webClass/blob/master/learnAjax/howToMakeAjaxCallWithJQuery.txt">How to make an AJAX call using JQuery</a>
 3. Using an AJAX call to get some data on your page
 4. Using an AJAX call to put some HTML on your page
 5. Using an AJAX call to display a popup
