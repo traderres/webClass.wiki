@@ -185,14 +185,14 @@
 
 
 
-## Module 21: Caching data in the back-end
+## Module 20: Caching data in the back-end
 1. Create a CacheUtilities class
 2. How to cache certain lists in the back-end
 <br/>
 <br/>
 
 
-## Module 20: Adding SSL encryption to Tomcat
+## Module 21: Adding SSL encryption to Tomcat
 1. How to create your own server cert
 2. How to add your server cert to Tomcat
 3. How to add your public cert to the browser 
