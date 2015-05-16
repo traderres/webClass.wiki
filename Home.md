@@ -202,7 +202,7 @@
 
 ## Module 22: Creating a "Redirector" Web App
 1. When to use the redirector
-2. How to create a redirect webapp using urlRewrite
+2. <a href="https://github.com/traderres/webClass/blob/master/redirectorWebApps/redirectingWebApp.txt">How to create a redirect webapp using urlRewrite</a>
 <br/>
 <br/>
 
