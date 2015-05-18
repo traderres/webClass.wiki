@@ -49,25 +49,26 @@
 <br/>
 
 
-## Module 6:  Intro to JavaScript
-1. Advantages/Disadvantages of JavaScript
-2. Great online book:  <a href="http://eloquentjavascript.net/">Eloquent JavaScript</a>
-<br/>
-<br/>
 
 
-## Module 7:  Intro to CSS
-4. CSS Fundamentals -- intro to divs
-5. Make the web app look better<br/>
+## Module 6:  Intro to CSS
+1. CSS Fundamentals -- intro to divs
+2. Make the web app look better<br/>
 <br/>
 
 
-## Module 8: Intro to Bootstrap 
+## Module 7: Intro to Bootstrap 
 1. How to add Bootstrap
 2. How to add a menu-bar to your web-app
 <br/>
 <br/>
 
+
+## Module 8:  Intro to JavaScript
+1. Advantages/Disadvantages of JavaScript
+2. Great online book:  <a href="http://eloquentjavascript.net/">Eloquent JavaScript</a>
+<br/>
+<br/>
 
 
 ## Module 9: Intro to Java 
