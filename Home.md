@@ -52,8 +52,10 @@
 
 
 ## Module 6:  Intro to CSS
-1. CSS Fundamentals -- intro to divs
-2. Make the web app look better<br/>
+1. CSS Fundamentals -- classes and ids
+2. Intro to divs
+3. Adding gradients to your web page
+<br/>
 <br/>
 
 
