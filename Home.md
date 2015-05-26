@@ -54,7 +54,7 @@
 ## Module 6:  Intro to CSS
 1. <a href="https://github.com/traderres/webClass/blob/master/learnCSS/idsAndClasses.txt">CSS Ids and Classes</a>
 2. <a href="https://github.com/traderres/webClass/blob/master/learnCSS/BlockAndInlineElements.txt">Inline vs Block Elements</a>
-4. Adding gradients to your web page
+4. <a href="https://github.com/traderres/webClass/blob/master/learnCSS/howToAddGradientToYourPage.txt">Adding a CSS gradient</a> to your standard header 
 <br/>
 <br/>
 
