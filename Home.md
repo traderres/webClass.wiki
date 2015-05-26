@@ -52,9 +52,9 @@
 
 
 ## Module 6:  Intro to CSS
-1. CSS Fundamentals -- classes and ids
-2. Intro to divs
-3. Adding gradients to your web page
+1. Intro to CSS classes and ids
+2. <a href="https://github.com/traderres/webClass/blob/master/learnCSS/BlockAndInlineElements.txt">Inline vs Block Elements</a>
+4. Adding gradients to your web page
 <br/>
 <br/>
 
