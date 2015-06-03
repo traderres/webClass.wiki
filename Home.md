@@ -168,10 +168,11 @@
 
               
 ## Module 18: Using Java to run SQL Calls 
-1. How to setup connection pool
-2. How to verify connection pool on web app startup
-3. Running SQL calls from your back-end code
-4. Running SQL transactions from your back-end code
+1. <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupSingleConnectionDataSource.txt">How to setup Single Connection Data Source</a> in a Java JAR
+2. How to setup connection pool for your web app
+3. How to verify your connection pool on web app startup
+3. Running SQL calls from your web app
+4. Running SQL transactions from web app
 <br/>
 <br/>
 
