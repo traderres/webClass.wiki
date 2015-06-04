@@ -169,10 +169,10 @@
               
 ## Module 18: Using Java to run SQL Calls 
 1. <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupSingleConnectionDataSource.txt">How to setup Single Connection Data Source</a> in a Java JAR
-2. How to setup connection pool for your web app
-3. How to verify your connection pool on web app startup
-3. Running SQL calls from your web app
-4. Running SQL transactions from web app
+2. <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupConnectionPoolWithTomcat6.txt">How to setup Tomcat 6 connection pool</a> for your web app
+3. <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupConnectionPoolWithTomcat7.txt">How to setup Tomcat 7 connection pool</a> for your web app
+4. Running SQL calls from your web app
+5. Running SQL transactions from web app
 <br/>
 <br/>
 
