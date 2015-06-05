@@ -171,8 +171,11 @@
 1. <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupSingleConnectionDataSource.txt">How to setup Single Connection Data Source</a> in a Java JAR
 2. <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupConnectionPoolWithTomcat6.txt">How to setup Tomcat 6 connection pool</a> for your web app
 3. <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupConnectionPoolWithTomcat7.txt">How to setup Tomcat 7 connection pool</a> for your web app
-4. Running SQL calls from your web app
-5. Running SQL transactions from web app
+4. How to run a SQL select 
+5. How to run a SQL insert
+6. How to run a SQL delete
+7. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringJdbc/howToRunSqlTransactionWithNoResults.txt">run a SQL transaction that returns nothing</a>
+8. How to run a SQL transaction that returns something 
 <br/>
 <br/>
 
