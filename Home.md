@@ -175,7 +175,7 @@
 5. How to run a SQL insert
 6. How to run a SQL delete
 7. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringJdbc/howToRunSqlTransactionWithNoResults.txt">run a SQL transaction that returns nothing</a>
-8. How to run a SQL transaction that returns something 
+8. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringJdbc/howToRunSqlTransactionWithReturnObject.txt">run a SQL transaction that returns an object</a> 
 <br/>
 <br/>
 
