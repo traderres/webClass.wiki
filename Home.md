@@ -109,7 +109,8 @@
 2. Throwing a Runtime Exception
 3. Try/Catch/Finally blocks
 4. Checked vs Unchecked Exceptions 
-5. Setting-up a Global Exception Handler
+5. Setting-up a Global Exception Handler for your java JAR
+6. Setting-up a Global Exception Handler for your java web app
 <br/>
 <br/>
 
