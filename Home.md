@@ -187,7 +187,7 @@
 2. Where is session data stored?  In the browser or the app server?
 3. Setting session when logging in
 4. Displaying session data on a web page
-5. How to make SessionUtils for a Spring MVC web app
+5. How to make <a href="https://github.com/traderres/webClass/blob/master/learnSpringMvcWeb/howToCreateSessionUtils.txt">SessionUtils for a Spring MVC web app</a>
 6. How to make SessionUtils for a Stripes MVC web app
 <br/>
 <br/>
