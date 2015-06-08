@@ -195,8 +195,8 @@
 
 
 ## Module 20: Caching data in the back-end
-1. How to <a href="https://github.com/traderres/webClass/blob/master/learnCaching/howToMakeCacheUsingGuavaLibs.txt">Create a UnitedStatesCache class for your web app</a>
-2. How to cache certain lists in the back-end
+1. How to <a href="https://github.com/traderres/webClass/blob/master/learnCaching/howToStoreGuaveCacheInWebAppContext.txt">Create a UnitedStatesCache stored in the Application Context</a> of the web app
+2. How to <a href="https://github.com/traderres/webClass/blob/master/learnCaching/howToStoreGuaveCacheInSpringBean.txt">Create a UnitedStatesCache stored as a Spring Bean</a> of the web app
 <br/>
 <br/>
 
