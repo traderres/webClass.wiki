@@ -102,7 +102,7 @@
 
 
 ## Module 12:  Intro to Spring
-1. Intro to spring beans
+1. Intro to <a href="https://github.com/traderres/webClass/blob/master/learnSpringMvcWeb/spring-beans.txt">spring beans</a>
 2. Dependency Injection explained
 <br/>
 <br/>
