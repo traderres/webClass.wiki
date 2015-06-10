@@ -101,10 +101,13 @@
 <br/>
 
 
+## Module 12:  Intro to Spring
+1. Intro to spring beans
+2. Dependency Injection explained
+<br/>
+<br/>
 
-
-
-## Module 12:  Handling Exceptions in Java
+## Module 13:  Handling Exceptions in Java
 1. Exceptions Explained
 2. Throwing a Runtime Exception
 3. Try/Catch/Finally blocks
@@ -119,7 +122,7 @@
 
 
 
-## Module 13:  Making AJAX calls
+## Module 14:  Making AJAX calls
 1. What is an AJAX call?
 2. <a href="https://github.com/traderres/webClass/blob/master/learnAjax/howToMakeAjaxCallWithJQuery.txt">How to make an AJAX call using JQuery</a>
 3. Using an AJAX call to get some data on your page
@@ -129,7 +132,7 @@
 <br/>
 
 
-## Module 14:  Intro to Maven
+## Module 15:  Intro to Maven
 1. What is Maven?
 2. Advantages of Maven
 3. Disadvantages of Maven
@@ -138,7 +141,7 @@
 <br/>
 
 
-## Module 15:  Intro to Tomcat
+## Module 16:  Intro to Tomcat
 1. What is Tomcat?
 2. What does it do for you?
 3. How to deploy/undeploy your web app to Tomcat
@@ -148,7 +151,7 @@
 
 
 
-## Module 16: Setting-up a MySql database
+## Module 17: Setting-up a MySql database
 1. How to create database tables 
 2. Using SQL to add data to the database tables (using MySql workbench)
 3. Using SQL to read data from the database tables (using MySql workbench)
@@ -157,7 +160,7 @@
 <br/>
 
 
-## Module 17: Learning SQL
+## Module 18: Learning SQL
 1. SQL Selects
 2. SQL Joins
 3. SQL inserts
@@ -168,7 +171,7 @@
 <br/>
 
               
-## Module 18: Intro to JDBC: Using Java to run SQL Calls 
+## Module 19: Intro to JDBC: Using Java to run SQL Calls 
 1. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupSingleConnectionDataSource.txt">setup a Single Connection Data Source</a> in a Java JAR
 2. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupConnectionPoolWithTomcat6.txt">setup a Tomcat 6 JDBC connection pool</a> for your web app
 3. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupConnectionPoolWithTomcat7.txt">setup a Tomcat 7 JDBC connection pool</a> for your web app
@@ -182,7 +185,7 @@
 <br/>
 
 
-## Module 19: Working with Session Data
+## Module 20: Working with Session Data
 1. What is session data?
 2. Where is session data stored?  In the browser or the app server?
 3. Setting session when logging in
@@ -194,14 +197,14 @@
 
 
 
-## Module 20: Caching data in the back-end
+## Module 21: Caching data in the back-end
 1. How to <a href="https://github.com/traderres/webClass/blob/master/learnCaching/howToStoreGuaveCacheInWebAppContext.txt">Create a UnitedStatesCache stored in the Application Context</a> of the web app
 2. How to <a href="https://github.com/traderres/webClass/blob/master/learnCaching/howToStoreGuaveCacheInSpringBean.txt">Create a UnitedStatesCache stored as a Spring Bean</a> of the web app
 <br/>
 <br/>
 
 
-## Module 21: Adding SSL encryption to Tomcat
+## Module 22: Adding SSL encryption to Tomcat
 1. How to create your own server cert
 2. How to add your server cert to Tomcat
 3. How to add your public cert to the browser 
@@ -211,14 +214,14 @@
 
 
 
-## Module 22: Creating a "Redirector" Web App
+## Module 23: Creating a "Redirector" Web App
 1. When to use the redirector
 2. <a href="https://github.com/traderres/webClass/blob/master/redirectorWebApps/redirectingWebApp.txt">How to create a redirect webapp using urlRewrite</a>
 <br/>
 <br/>
 
 
-## Module 23: Setting-up a Load Balancer
+## Module 24: Setting-up a Load Balancer
 1. Advantages & Disadvantages
 2. How to setup a load balancer using apache mod_jk
 3. Deploying your webapp to multiple Tomcats
