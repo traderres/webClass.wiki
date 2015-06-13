@@ -174,10 +174,10 @@
               
 ## Module 19: Intro to JDBC: Using Java to run SQL Calls 
 1. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupSingleConnectionDataSource.txt">setup a Single Connection Data Source</a> in a Java JAR
-2. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupJndiConnectionPoolWithTomcat6.txt">setup a JNDI connection pool with Tomcat 6</a> for your web app
-3. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupJndiConnectionPoolWithTomcat6.txt">setup a JNDI connection pool with Tomcat 7a> for your web app
-4. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupJndiConnectionPoolWithC3P0.txt">setup a JNDI connection pool with C3P0a> for your web app
-5. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupSpringBeanConnectPoolWithTomcat7.txt.txt">setup a Spring Bean connection pool with Tomcat</a> 
+2. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupJndiConnectionPoolWithTomcat6.txt">setup a JNDI connection pool with Tomcat 6</a>
+3. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupJndiConnectionPoolWithTomcat6.txt">setup a JNDI connection pool with Tomcat 7</a>
+4. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupJndiConnectionPoolWithC3P0.txt">setup a JNDI connection pool with C3P0</a>
+5. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupSpringBeanConnectPoolWithTomcat7.txt">setup a Spring Bean connection pool with Tomcat 7</a> 
 6. How to run a SQL select 
 7. How to run a SQL insert
 8. How to run a SQL delete
