@@ -177,11 +177,12 @@
 2. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupConnectionPoolWithTomcat6.txt">setup a Tomcat 6 JDBC connection pool</a> for your web app
 3. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupConnectionPoolWithTomcat7.txt">setup a Tomcat 7 JDBC connection pool</a> for your web app
 4. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupConnectionPoolWithC3P0.txt">setup a C3P0 JDBC connection pool</a> for your web app
-5. How to run a SQL select 
-6. How to run a SQL insert
-7. How to run a SQL delete
-8. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringJdbc/howToRunSqlTransactionWithNoResults.txt">run a SQL transaction that returns nothing</a>
-9. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringJdbc/howToRunSqlTransactionWithReturnObject.txt">run a SQL transaction that returns an object</a> 
+5. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupConnectPoolWithSpringBeans.txt">setup a Tomcat 7 JDBC connection pool using Spring Beans</a> 
+6. How to run a SQL select 
+7. How to run a SQL insert
+8. How to run a SQL delete
+9. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringJdbc/howToRunSqlTransactionWithNoResults.txt">run a SQL transaction that returns nothing</a>
+10. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringJdbc/howToRunSqlTransactionWithReturnObject.txt">run a SQL transaction that returns an object</a> 
 <br/>
 <br/>
 
