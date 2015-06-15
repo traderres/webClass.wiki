@@ -178,16 +178,21 @@
 3. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupJndiConnectionPoolWithTomcat6.txt">setup a JNDI connection pool with Tomcat 7</a>
 4. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupJndiConnectionPoolWithC3P0.txt">setup a JNDI connection pool with C3P0</a>
 5. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupSpringBeanConnectPoolWithTomcat7.txt">setup a Spring Bean connection pool with Tomcat 7</a> 
-6. How to run a SQL select 
-7. How to run a SQL insert
-8. How to run a SQL delete
-9. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringJdbc/howToRunSqlTransactionWithNoResults.txt">run a SQL transaction that returns nothing</a>
-10. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringJdbc/howToRunSqlTransactionWithReturnObject.txt">run a SQL transaction that returns an object</a> 
+6. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupSpringBeanConnectPoolWithC3p0.txt">setup a Spring Bean connection pool with C3P0</a>
+<br/>
+<br/>
+              
+## Module 20: Intro to JDBC: Using Java to run SQL Calls 
+1. How to run a SQL select 
+2. How to run a SQL insert
+3. How to run a SQL delete
+4. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringJdbc/howToRunSqlTransactionWithNoResults.txt">run a SQL transaction that returns nothing</a>
+5. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringJdbc/howToRunSqlTransactionWithReturnObject.txt">run a SQL transaction that returns an object</a> 
 <br/>
 <br/>
 
 
-## Module 20: Working with Session Data
+## Module 21: Working with Session Data
 1. What is session data?
 2. Where is session data stored?  In the browser or the app server?
 3. Setting session when logging in
@@ -199,14 +204,14 @@
 
 
 
-## Module 21: Caching data in the back-end
+## Module 22: Caching data in the back-end
 1. How to <a href="https://github.com/traderres/webClass/blob/master/learnCaching/howToStoreGuaveCacheInWebAppContext.txt">Create a UnitedStatesCache stored in the Application Context</a> of the web app
 2. How to <a href="https://github.com/traderres/webClass/blob/master/learnCaching/howToStoreGuaveCacheInSpringBean.txt">Create a UnitedStatesCache stored as a Spring Bean</a> of the web app
 <br/>
 <br/>
 
 
-## Module 22: Adding SSL encryption to Tomcat
+## Module 23: Adding SSL encryption to Tomcat
 1. How to create your own server cert
 2. How to add your server cert to Tomcat
 3. How to add your public cert to the browser 
@@ -216,14 +221,14 @@
 
 
 
-## Module 23: Creating a "Redirector" Web App
+## Module 24: Creating a "Redirector" Web App
 1. When to use the redirector
 2. <a href="https://github.com/traderres/webClass/blob/master/redirectorWebApps/redirectingWebApp.txt">How to create a redirect webapp using urlRewrite</a>
 <br/>
 <br/>
 
 
-## Module 24: Setting-up a Load Balancer
+## Module 25: Setting-up a Load Balancer
 1. Advantages & Disadvantages
 2. How to setup a load balancer using apache mod_jk
 3. Deploying your webapp to multiple Tomcats
