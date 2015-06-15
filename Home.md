@@ -172,7 +172,7 @@
 <br/>
 
               
-## Module 19: Intro to JDBC: Using Java to run SQL Calls 
+## Module 19: Intro to JDBC Connection Pools
 1. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupSingleConnectionDataSource.txt">setup a Single Connection Data Source</a> in a Java JAR
 2. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupJndiConnectionPoolWithTomcat6.txt">setup a JNDI connection pool with Tomcat 6</a>
 3. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupJndiConnectionPoolWithTomcat6.txt">setup a JNDI connection pool with Tomcat 7</a>
