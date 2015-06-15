@@ -182,7 +182,7 @@
 <br/>
 <br/>
               
-## Module 20: Intro to JDBC: Using Java to run SQL Calls 
+## Module 20: Using Java to run SQL Calls 
 1. How to run a SQL select 
 2. How to run a SQL insert
 3. How to run a SQL delete
