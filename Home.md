@@ -179,7 +179,7 @@
 4. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupJndiConnectionPoolWithC3P0.txt">setup a JNDI connection pool with C3P0</a>
 5. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupSpringBeanConnectPoolWithTomcat7.txt">setup a Spring Bean connection pool with Tomcat 7</a> 
 6. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupSpringBeanConnectPoolWithC3p0.txt">setup a Spring Bean connection pool with C3P0</a>
-7. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToEncryptPropertyValues.txt">encrypt property values in Spring</a>
+7. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToEncryptPropertyValues.txt">encrypt/decrypt property values in Spring</a>
 <br/>
 <br/>
               
