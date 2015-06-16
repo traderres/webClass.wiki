@@ -236,3 +236,6 @@
 3. Connect your Tomcats to the load balancer
 <br/>
 <br/>
+
+## Module 26: Setting-up Java Unit Tests
+1. How to <a href="https://github.com/traderres/webClass/blob/master/learnUnitTests/howToSetupUnitTestWithSpringDataSource.txt">setup a unit test using Spring</a>
