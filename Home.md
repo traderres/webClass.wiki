@@ -115,9 +115,10 @@
 
 ## Module 12:  Property Files
 1. How to <a href="https://github.com/traderres/webClass/blob/master/learnPropertyFiles/howToReadPropertiesIntoWebAppContext.txt">read property values and store in webapp context</a>
-2. How to <a href="https://github.com/traderres/webClass/blob/master/learnPropertyFiles/howToReadPropertiesUsingSpring.txt">read property values using Spring</a>
-3. How to <a href="https://github.com/traderres/webClass/blob/master/learnPropertyFiles/howToEncryptPropertyValues.txt">encrypt/decrypt property values in Spring</a>
-4. Where should property files be stored?  In Tomcat/lib or the WAR?
+2. How to <a href="https://github.com/traderres/webClass/blob/master/learnPropertyFiles/howToReadPropertiesUsingSpring.txt">read property values w/Spring injection</a>
+3. How to <a href="https://github.com/traderres/webClass/blob/master/learnPropertyFiles/howToReadPropertiesUsingSpring2.txt">read property values w/o Spring injection</a>
+4. How to <a href="https://github.com/traderres/webClass/blob/master/learnPropertyFiles/howToEncryptPropertyValues.txt">encrypt/decrypt property values in Spring</a>
+5. Where should property files be stored?  In Tomcat/lib or the WAR?
 <br/>
 <br/>
 
