@@ -71,6 +71,9 @@
 <br/>
 <br/>
 
+
+
+
 ## Module 8:  Logging in Java w/Logback
 1. Logging explained
 2. How to add Logback to a java command-line program
@@ -80,7 +83,19 @@
 <br/>
 
 
-## Module 9: Web App Startup & Shutdown
+
+## Module 9:  Handling Exceptions in Java
+1. Exceptions Explained
+2. Throwing a Runtime Exception
+3. Try/Catch/Finally blocks
+4. Checked vs Unchecked Exceptions 
+5. Setting-up a Global Exception Handler for your java JAR
+6. Setting-up a Global Exception Handler for your java web app
+<br/>
+<br/>
+
+
+## Module 10: Web App Startup & Shutdown
 1. Listener Class explained
 2. Running Java code on web app startup
 3. Running Java code on web app shutdown
@@ -90,7 +105,7 @@
 
 
 
-## Module 10:  Intro to Spring
+## Module 11:  Intro to Spring
 1. Spring beans explained
 2. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringBeans/howToLoadSpringBeans.txt">load spring beans</a>
 3. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringBeans/howToPrintAllLoadedSpringBeans.txt">print all loaded spring beans</a>
@@ -98,7 +113,7 @@
 <br/>
 
 
-## Module 11:  Property Files
+## Module 12:  Property Files
 1. How to <a href="https://github.com/traderres/webClass/blob/master/learnPropertyFiles/howToReadPropertiesIntoWebAppContext.txt">read property values and store in webapp context</a>
 2. How to <a href="https://github.com/traderres/webClass/blob/master/learnPropertyFiles/howToReadPropertiesUsingSpring.txt">read property values using Spring</a>
 3. How to <a href="https://github.com/traderres/webClass/blob/master/learnPropertyFiles/howToEncryptPropertyValues.txt">encrypt/decrypt property values in Spring</a>
@@ -106,17 +121,6 @@
 <br/>
 <br/>
 
-
-
-## Module 12:  Handling Exceptions in Java
-1. Exceptions Explained
-2. Throwing a Runtime Exception
-3. Try/Catch/Finally blocks
-4. Checked vs Unchecked Exceptions 
-5. Setting-up a Global Exception Handler for your java JAR
-6. Setting-up a Global Exception Handler for your java web app
-<br/>
-<br/>
 
 
 
