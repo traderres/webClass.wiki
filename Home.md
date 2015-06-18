@@ -59,21 +59,9 @@
 <br/>
 
 
-## Module 7: Intro to Bootstrap 
-1. How to add Bootstrap
-2. How to add a menu-bar to your web-app
-<br/>
-<br/>
 
 
-## Module 8:  Intro to JavaScript
-1. Advantages/Disadvantages of JavaScript
-2. Great online book:  <a href="http://eloquentjavascript.net/">Eloquent JavaScript</a>
-<br/>
-<br/>
-
-
-## Module 9: Intro to Java 
+## Module 7: Intro to Java 
 1. Advantages/Disadvantages of Java
 2. Java objects
 3. Java classes
@@ -83,7 +71,7 @@
 <br/>
 <br/>
 
-## Module 10:  Logging in Java w/Logback
+## Module 8:  Logging in Java w/Logback
 1. Logging explained
 2. How to add Logback to a java command-line program
 2. How to add Logback to a java web app
@@ -92,23 +80,34 @@
 <br/>
 
 
-## Module 11: Web App Startup & Shutdown
+## Module 9: Web App Startup & Shutdown
 1. Listener Class explained
 2. Running Java code on web app startup
-3. Running Javfa code on web app shutdown
+3. Running Java code on web app shutdown
 4. <a href="https://github.com/traderres/webClass/blob/master/learnSpringMvcWeb/howToCreateApplicationWatcher.txt">How to create Application Watcher Class</a>
 <br/>
 <br/>
 
 
-## Module 12:  Intro to Spring
+
+## Module 10:  Intro to Spring
 1. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringBeans/howToLoadSpringBeans.txt">load spring beans</a>
 2. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringBeans/howToPrintAllLoadedSpringBeans.txt">print all loaded spring beans</a>
 3. How to inject a spring bean
 <br/>
 <br/>
 
-## Module 13:  Handling Exceptions in Java
+
+## Module 11:  Property Files
+1. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringBeans/howToLoadSpringBeans.txt">load spring beans</a>
+2. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringBeans/howToPrintAllLoadedSpringBeans.txt">print all loaded spring beans</a>
+3. How to inject a spring bean
+<br/>
+<br/>
+
+
+
+## Module 12:  Handling Exceptions in Java
 1. Exceptions Explained
 2. Throwing a Runtime Exception
 3. Try/Catch/Finally blocks
@@ -120,7 +119,11 @@
 
 
 
-
+## Module 13:  Intro to JavaScript
+1. Advantages/Disadvantages of JavaScript
+2. Great online book:  <a href="http://eloquentjavascript.net/">Eloquent JavaScript</a>
+<br/>
+<br/>
 
 
 ## Module 14:  Making AJAX calls
@@ -133,7 +136,15 @@
 <br/>
 
 
-## Module 15:  Intro to Maven
+
+## Module 15: Intro to Bootstrap 
+1. How to add Bootstrap
+2. How to add a menu-bar to your web-app
+<br/>
+<br/>
+
+
+## Module 16:  Intro to Maven
 1. What is Maven?
 2. Advantages of Maven
 3. Disadvantages of Maven
@@ -142,7 +153,7 @@
 <br/>
 
 
-## Module 16:  Intro to Tomcat
+## Module 17:  Intro to Tomcat
 1. What is Tomcat?
 2. What does it do for you?
 3. How to deploy/undeploy your web app to Tomcat
@@ -152,7 +163,7 @@
 
 
 
-## Module 17: Setting-up a MySql database
+## Module 18: Setting-up a MySql database
 1. How to create database tables 
 2. Using SQL to add data to the database tables (using MySql workbench)
 3. Using SQL to read data from the database tables (using MySql workbench)
@@ -161,7 +172,7 @@
 <br/>
 
 
-## Module 18: Learning SQL
+## Module 19: Learning SQL
 1. SQL Selects
 2. SQL Joins
 3. SQL inserts
@@ -172,7 +183,7 @@
 <br/>
 
               
-## Module 19: Intro to JDBC Connection Pools
+## Module 20: Intro to JDBC Connection Pools
 1. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupSingleConnectionDataSource.txt">setup a Single Connection Data Source</a> in a Java JAR
 2. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupJndiConnectionPoolWithTomcat6.txt">setup a JNDI connection pool with Tomcat 6</a>
 3. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupJndiConnectionPoolWithTomcat6.txt">setup a JNDI connection pool with Tomcat 7</a>
@@ -183,7 +194,7 @@
 <br/>
 <br/>
               
-## Module 20: Using Java to run SQL Calls 
+## Module 21: Using Java to run SQL Calls 
 1. How to run a SQL select 
 2. How to run a SQL insert
 3. How to run a SQL delete
@@ -193,7 +204,7 @@
 <br/>
 
 
-## Module 21: Working with Session Data
+## Module 22: Working with Session Data
 1. What is session data?
 2. Where is session data stored?  In the browser or the app server?
 3. Setting session when logging in
@@ -205,14 +216,14 @@
 
 
 
-## Module 22: Caching data in the back-end
+## Module 23: Caching data in the back-end
 1. How to <a href="https://github.com/traderres/webClass/blob/master/learnCaching/howToStoreGuaveCacheInWebAppContext.txt">Create a UnitedStatesCache stored in the Application Context</a> of the web app
 2. How to <a href="https://github.com/traderres/webClass/blob/master/learnCaching/howToStoreGuaveCacheInSpringBean.txt">Create a UnitedStatesCache stored as a Spring Bean</a> of the web app
 <br/>
 <br/>
 
 
-## Module 23: Adding SSL encryption to Tomcat
+## Module 24: Adding SSL encryption to Tomcat
 1. How to create your own server cert
 2. How to add your server cert to Tomcat
 3. How to add your public cert to the browser 
@@ -222,14 +233,14 @@
 
 
 
-## Module 24: Creating a "Redirector" Web App
+## Module 25: Creating a "Redirector" Web App
 1. When to use the redirector
 2. <a href="https://github.com/traderres/webClass/blob/master/redirectorWebApps/redirectingWebApp.txt">How to create a redirect webapp using urlRewrite</a>
 <br/>
 <br/>
 
 
-## Module 25: Setting-up a Load Balancer
+## Module 26: Setting-up a Load Balancer
 1. Advantages & Disadvantages
 2. How to setup a load balancer using apache mod_jk
 3. Deploying your webapp to multiple Tomcats
@@ -237,5 +248,5 @@
 <br/>
 <br/>
 
-## Module 26: Setting-up Java Unit Tests
+## Module 28: Setting-up Java Unit Tests
 1. How to <a href="https://github.com/traderres/webClass/blob/master/learnUnitTests/howToSetupUnitTestWithSpringDataSource.txt">setup a unit test using Spring</a>
