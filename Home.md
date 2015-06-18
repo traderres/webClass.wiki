@@ -91,17 +91,18 @@
 
 
 ## Module 10:  Intro to Spring
-1. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringBeans/howToLoadSpringBeans.txt">load spring beans</a>
-2. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringBeans/howToPrintAllLoadedSpringBeans.txt">print all loaded spring beans</a>
-3. How to inject a spring bean
+1. Spring beans explained
+2. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringBeans/howToLoadSpringBeans.txt">load spring beans</a>
+3. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringBeans/howToPrintAllLoadedSpringBeans.txt">print all loaded spring beans</a>
 <br/>
 <br/>
 
 
 ## Module 11:  Property Files
-1. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringBeans/howToLoadSpringBeans.txt">load spring beans</a>
-2. How to <a href="https://github.com/traderres/webClass/blob/master/learnSpringBeans/howToPrintAllLoadedSpringBeans.txt">print all loaded spring beans</a>
-3. How to inject a spring bean
+1. How to <a href="https://github.com/traderres/webClass/blob/master/learnPropertyFiles/howToReadPropertiesIntoWebAppContext.txt">read property values and store in webapp context</a>
+2. How to <a href="https://github.com/traderres/webClass/blob/master/learnPropertyFiles/howToReadPropertiesUsingSpring.txt">read property values using Spring</a>
+3. How to <a href="https://github.com/traderres/webClass/blob/master/learnPropertyFiles/howToEncryptPropertyValues.txt">encrypt/decrypt property values in Spring</a>
+4. Where should property files be stored?  In Tomcat/lib or the WAR?
 <br/>
 <br/>
 
@@ -190,7 +191,6 @@
 4. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupJndiConnectionPoolWithC3P0.txt">setup a JNDI connection pool with C3P0</a>
 5. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupSpringBeanConnectPoolWithTomcat7.txt">setup a Spring Bean connection pool with Tomcat 7</a> 
 6. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToSetupSpringBeanConnectPoolWithC3p0.txt">setup a Spring Bean connection pool with C3P0</a>
-7. How to <a href="https://github.com/traderres/webClass/blob/master/learnJdbcConnectionPools/howToEncryptPropertyValues.txt">encrypt/decrypt property values in Spring</a>
 <br/>
 <br/>
               
