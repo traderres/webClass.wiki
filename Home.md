@@ -65,7 +65,7 @@
 1. Advantages/Disadvantages of Java
 2. Java objects
 3. Java classes
-4. <a href="https://github.com/traderres/webClass/blob/master/learnJava/howToManipulateCollections.txt">Java Collections</a> -- e.g., Lists, Maps
+4. <a href="https://github.com/traderres/webClass/blob/master/learnJava/learnJavaCollections.txt">Java Collections</a> -- e.g., Lists, Maps
 5. Java JAR files explained 
 6. Java WAR files explained
 <br/>
