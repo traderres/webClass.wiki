@@ -77,10 +77,11 @@
 ## Module 8:  Logging in Java w/Logback
 1. Intro to Logback 
 2. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogback/howToSetupLogbackInJavaJar.txt">add Logback to a java JAR project</a>
-3. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogback/howToSetupLogbackInSpringMvcWebApp.txt">add Logback to a Spring MVC Web App</a>
-4. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogback/howToSetupLogbackInNonSpringMvcWebApp.txt">add Logback to a non-Spring MVC Web App</a>
-5. Sample logback.xml
-6. Logback Tricks
+3. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogback/howToSetupLogbackForTesting.txt">setup Logback for JUnit Testing</a>
+4. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogback/howToSetupLogbackInSpringMvcWebApp.txt">add Logback to a Spring MVC Web App</a>
+5. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogback/howToSetupLogbackInNonSpringMvcWebApp.txt">add Logback to a non-Spring MVC Web App</a>
+6. Sample logback.xml
+7. Logback Tricks
 <br/>
 <br/>
 
