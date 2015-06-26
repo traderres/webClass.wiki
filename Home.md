@@ -74,7 +74,7 @@
 
 
 
-## Module 8:  Logging in Java w/Logback
+## Module 8:  Logging in Java w/SLF4j & Logback
 1. Intro to Logback 
 2. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogback/howToSetupLogbackInJavaJar.txt">add Logback to a java JAR project</a>
 3. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogback/howToSetupLogbackForTesting.txt">setup Logback for JUnit Testing</a>
