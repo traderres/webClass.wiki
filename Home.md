@@ -81,8 +81,7 @@
 4. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogback/howToSetupLogbackInSpringMvcWebApp.txt">add Logback to a Spring MVC Web App</a>
 5. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogback/howToSetupLogbackInNonSpringMvcWebApp.txt">add Logback to a non-Spring MVC Web App</a>
 6. Sample logback.xml
-7. Logback Tricks
-<br/>
+7. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogback/howToBuildSLF4jIntoYourJavaJar.txt">use SLF4J into your Java JAR</a> to make it easy for others<br/>
 <br/>
 
 
