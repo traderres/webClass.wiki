@@ -74,14 +74,14 @@
 
 
 
-## Module 8:  Logging in Java w/SLF4J & Logback
-1. Intro to <a href="https://github.com/traderres/webClass/blob/master/learnLogback/introToSLF4J.txt">SFLJ & Logback</a>
-2. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogback/howToSetupLogbackInJavaJar.txt">add Logback to a java JAR project</a>
-3. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogback/howToSetupLogbackForTesting.txt">setup Logback for JUnit Testing</a>
-4. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogback/howToSetupLogbackInSpringMvcWebApp.txt">add Logback to a Spring MVC Web App</a>
-5. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogback/howToSetupLogbackInNonSpringMvcWebApp.txt">add Logback to a non-Spring MVC Web App</a>
-6. Sample <a href="https://github.com/traderres/webClass/blob/master/learnLogback/sampleLogback.txt">logback.xml</a>
-7. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogback/howToBuildSLF4jIntoYourJar.txt">use SLF4J in your Java JAR</a> to make it easy for others<br/>
+## Module 8:  Logging to Logging w/SLF4J & Logback
+1. Intro to <a href="https://github.com/traderres/webClass/blob/master/learnLogging/introToSLF4J.txt">SFLJ & Logback</a>
+2. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogging/howToSetupLogbackInJavaJar.txt">add Logback to a java JAR project</a>
+3. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogging/howToSetupLogbackForTesting.txt">setup Logback for JUnit Testing</a>
+4. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogging/howToSetupLogbackInSpringMvcWebApp.txt">add Logback to a Spring MVC Web App</a>
+5. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogging/howToSetupLogbackInNonSpringMvcWebApp.txt">add Logback to a non-Spring MVC Web App</a>
+6. Sample <a href="https://github.com/traderres/webClass/blob/master/learnLogging/sampleLogback.txt">logback.xml</a>
+7. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogging/howToBuildSLF4jIntoYourJar.txt">use SLF4J in your Java JAR</a> to make it easy for others<br/>
 <br/>
 
 
