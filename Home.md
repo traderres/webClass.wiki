@@ -75,7 +75,7 @@
 
 
 ## Module 8:  Logging in Java w/SLF4J & Logback
-1. <a href="https://github.com/traderres/webClass/blob/master/learnLogback/intoToSLF4J.txt">Intro to SFLJ & Logback </a>
+1. Intro to <a href="https://github.com/traderres/webClass/blob/master/learnLogback/introToSLF4J.txt">SFLJ & Logback</a>
 2. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogback/howToSetupLogbackInJavaJar.txt">add Logback to a java JAR project</a>
 3. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogback/howToSetupLogbackForTesting.txt">setup Logback for JUnit Testing</a>
 4. How to <a href="https://github.com/traderres/webClass/blob/master/learnLogback/howToSetupLogbackInSpringMvcWebApp.txt">add Logback to a Spring MVC Web App</a>
