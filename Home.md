@@ -22,7 +22,8 @@
 
 ## Module 3: Setup Source Control using Git
 <ul>
-   <li><a href="https://github.com/traderres/webClass/blob/master/learnGit/howToSetupGitForSourceControl.txt">How to setup Git for Source Control</a></li>
+   <li><a href="https://github.com/traderres/webClass/blob/master/learnGit/howToSetupGitAndCreateRepository.txt">How to install Git and create a repository</a></li>
+  <li><a href="https://github.com/traderres/webClass/blob/master/learnGit/howToSetupGitAndConnectToExistingRepository.txt">How to install Git and connect to an existing repository</a></li>
  </ul>
 <br/>
 <br/>
