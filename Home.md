@@ -258,11 +258,16 @@
 
 ## Module 28: Setting-up Java Unit Tests
 1. How to <a href="https://github.com/traderres/webClass/blob/master/learnUnitTests/howToSetupUnitTestWithSpringDataSource.txt">setup a unit test using Spring</a>
-
-
 <br/>
 <br/>
 
 ## Module 29: Intro to Angular 
 1. How to <a href="https://github.com/traderres/webClass/blob/master/learnAngular/howToAddAngularToSpringMvcWebApp.txt">add Angular to your Spring MVC Web App</a>
+<br/>
+<br/>
 
+## Module 30: MySql Tricks 
+1. How to <a href="https://github.com/traderres/webClass/blob/master/learnMysql/howToGetGeneratedIdFromTable.txt">Get the Generated ID</a>
+2. How to <a href="https://github.com/traderres/webClass/blob/master/learnMysql/howToResetMyPassword.txt">Reset the MySql Password</a>
+3. How to <a href="https://github.com/traderres/webClass/blob/master/learnMysql/howToSetTransactionLevel.txt">Set the Transaction Level</a>
+4. How to <a href="https://github.com/traderres/webClass/blob/master/learnMysql/howToUseMySqlDates.txt">Work with Dates</a>
