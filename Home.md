@@ -271,3 +271,8 @@
 2. How to <a href="https://github.com/traderres/webClass/blob/master/learnMysql/howToResetMyPassword.txt">Reset the MySql Password</a>
 3. How to <a href="https://github.com/traderres/webClass/blob/master/learnMysql/howToSetTransactionLevel.txt">Set the Transaction Level</a>
 4. How to <a href="https://github.com/traderres/webClass/blob/master/learnMysql/howToUseMySqlDates.txt">Work with Dates</a>
+
+## Module 31: Intro to Grails
+1. How to <a href="https://github.com/traderres/webClass/blob/master/learnGrails/howToSetupIntellijForGrailsDebugging.txt">setup IntelliJ to debug a Grails App</a>
+<br/>
+<br/>
