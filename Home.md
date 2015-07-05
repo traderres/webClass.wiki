@@ -271,8 +271,14 @@
 2. How to <a href="https://github.com/traderres/webClass/blob/master/learnMysql/howToResetMyPassword.txt">Reset the MySql Password</a>
 3. How to <a href="https://github.com/traderres/webClass/blob/master/learnMysql/howToSetTransactionLevel.txt">Set the Transaction Level</a>
 4. How to <a href="https://github.com/traderres/webClass/blob/master/learnMysql/howToUseMySqlDates.txt">Work with Dates</a>
+<br/>
+<br/>
 
 ## Module 31: Intro to Grails
-1. How to <a href="https://github.com/traderres/webClass/blob/master/learnGrails/howToSetupIntellijForGrailsDebugging.txt">setup IntelliJ to debug a Grails App</a>
+1. How to <a href="https://github.com/traderres/webClass/blob/master/learnGrails/howToSetupAndDebugGrails2.3WebAppWithIntellij.txt">Setup & Debug a Grails 2.3 Web App w/IntelliJ</a>
+2. How to <a href="https://github.com/traderres/webClass/blob/master/learnGrails/howToSetupAndDebugGrails2.4WebAppWithIntellij.txt">Setup & Debug a Grails 2.4 Web App w/IntelliJ</a>
+3. How to <a href="https://github.com/traderres/webClass/blob/master/learnGrails/howToUpgradeJqueryUsingAssetPipeline.txt">Upgrade jQuery using asset-pipeline</a> grails plugin
+4. How to <a href="https://github.com/traderres/webClass/blob/master/learnGrails/howToUpgradeJqueryUsingResourcesPlugin.txt">Upgrade jQuery using resources</a> grails plugin
+5. How to <a href="https://github.com/traderres/webClass/blob/master/learnGrails/howToUseMavenForGrailsDependencies.txt">Use Maven to handle all Grails dependencie</a>
 <br/>
 <br/>
