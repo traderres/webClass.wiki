@@ -4,7 +4,8 @@
 
 ## Module 1: Setup your development env
  <ul>
-   <li><a href="https://github.com/traderres/webClass/blob/master/learnToSetupDevelopmentEnv/howToSetupDevelopmentEnvironment.txt">How to setup Development Environment</a></li>
+   <li>How to <a href="https://github.com/traderres/webClass/blob/master/learnToSetupDevelopmentEnv/howToSetupDevEnvUsingEclipse.txt">setup Development Environment using Eclipse</a></li>
+ <li>How to <a href="https://github.com/traderres/webClass/blob/master/learnToSetupDevelopmentEnv/howToSetupDevEnvUsingIntellij.txt">setup Development Environment using Intellij</a></li>
  </ul>
 <br/>
 <br/>
