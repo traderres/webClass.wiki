@@ -13,9 +13,10 @@
 
 ## Module 2: Create a basic Spring MVC Web App 
  <ul>
-   <li><a href="https://github.com/traderres/webClass/blob/master/learnSpringMvcWeb/howToCreateBasicSpringMvcWebApp_usingEclipseANT.txt">Create a basic Spring MVC Web App using Eclipse and ANT</a></li>
-   <li><a href="https://github.com/traderres/webClass/blob/master/learnSpringMvcWeb/howToCreateBasicSpringMvcWebApp_usingEclipseMaven.txt">Create a basic Spring MVC Web App using Eclipse and Maven</a></li>
-   <li><a href="https://github.com/traderres/webClass/blob/master/learnSpringMvcWeb/howToCreateBasicSpringMvcWebApp_usingIntellijMaven.txt">Create a basic Spring MVC Web App using Intellij and Maven</a></li>
+   <li><a href="https://github.com/traderres/webClass/blob/master/learnSpringMvcWeb/howToCreateSpringMvcWebApp_usingEclipseANT.txt">Debug a Spring MVC Web App using Eclipse and ANT</a></li>
+   <li><a href="https://github.com/traderres/webClass/blob/master/learnSpringMvcWeb/howToCreateSpringMvcWebApp_usingEclipseMaven.txt">Debug a Spring MVC Web App using Eclipse and Maven</a></li>
+   <li><a href="https://github.com/traderres/webClass/blob/master/learnSpringMvcWeb/howToCreateSpringMvcWebApp_usingIntellijMaven_cargoPlugin.txt">Debug a Spring MVC Web App using Intellij, Maven, and Cargo Plugin</a></li>
+   <li><a href="https://github.com/traderres/webClass/blob/master/learnSpringMvcWeb/howToCreateSpringMvcWebApp_usingIntellijMaven_tomcatPlugin.txt">Debug a Spring MVC Web App using Intellij, Maven, and Tomcat Plugin</a></li>
 </ul>
 <br/>
 <br/>
