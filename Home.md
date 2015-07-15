@@ -69,8 +69,7 @@
 2. Java objects
 3. Java classes
 4. <a href="https://github.com/traderres/webClass/blob/master/learnJava/learnJavaCollections.txt">Java Collections</a> -- e.g., Lists, Maps
-5. Java JAR files explained 
-6. Java WAR files explained
+5. How to <a href="https://github.com/traderres/webClass/blob/master/learnJava/howToCreateJavaCommandLineProgramUsingEclipseMaven.txt">create a Java command-line program using Eclipse & Maven</a>
 <br/>
 <br/>
 
